@@ -1,0 +1,46 @@
+PageCleave
+Copyright 2026 Arbaz Siddiqui
+Licensed under the Apache License, Version 2.0 (LICENSE).
+
+The model file (pagecleave/model/tiny.json) and all code in this repository are original work. No third-party
+code or model weights are included. The package depends on, but does not bundle, the following:
+
+  numpy        BSD-3-Clause   https://github.com/numpy/numpy
+  Pillow       MIT-CMU        https://github.com/python-pillow/Pillow
+  pypdfium2    Apache-2.0 or BSD-3-Clause, with PDFium (BSD-3-Clause)   https://github.com/pypdfium2-team/pypdfium2
+  pytesseract  Apache-2.0     https://github.com/madmaze/pytesseract
+  Tesseract    Apache-2.0     https://github.com/tesseract-ocr/tesseract (installed separately; the Dockerfile
+                              installs the Debian packages tesseract-ocr and its language packs)
+  PyMuPDF      AGPL-3.0 or commercial license (Artifex)   https://github.com/pymupdf/PyMuPDF
+                              optional, only with `pip install "pagecleave[mupdf]"`; used automatically when installed
+
+The browser demo (demo/) bundles these libraries, each with its license file next to it in demo/lib/:
+
+  pdf.js 6.5.438            Apache-2.0     https://github.com/mozilla/pdf.js
+  tesseract.js 7.0.0        Apache-2.0     https://github.com/naptha/tesseract.js
+  tesseract.js-core 7.0.0   Apache-2.0     https://github.com/naptha/tesseract.js-core
+  pdf-lib 1.17.1            MIT            https://github.com/Hopding/pdf-lib
+
+Training data
+
+The model was trained on page text and page images from the sources below. The model holds no pages and no text.
+Credit is given here as the sources ask.
+
+  EU Publications Office (EUR-Lex/Cellar): Commission and Council acts, Court of Justice orders.
+    Source: EUR-Lex/Cellar, (c) European Union, 2010-2025. Reuse under Commission Decision 2011/833/EU,
+    Council Decision (EU) 2017/1842 and the Court of Justice copyright notice; EU-owned content under CC BY 4.0.
+    Pages were rendered, degraded and OCR'd by PageCleave.
+  OpenPSS (Dutch Woo public records), via the nutrientdocs/openpss-mirror dataset.
+    van Heusden, Kamps and Marx, "OpenPSS: An Open Page Stream Segmentation Benchmark", TPDL 2024,
+    doi:10.1007/978-3-031-72437-4_24.
+  TABME++ (bevaya/TABMEpp on Hugging Face), MIT.
+  US federal works (no copyright, 17 USC 105): GovInfo House bills and IRS forms.
+  Dutch government publications from open.overheid.nl (Auteurswet articles 11 and 15b).
+  e-Gov Public Comment, Digital Agency, Japan (Public Data License 1.0).
+  korea.kr press releases (KOGL Type 1).
+  Executive Yuan Gazette, Taiwan (Copyright Act Article 9).
+  Gazette of India (Copyright Act 1957, section 52(1)(q)(i)).
+  Royal Thai Government Gazette (Copyright Act B.E. 2537, section 7).
+  Vietnam Official Gazette, congbao.chinhphu.vn (IP Law Article 15(2)).
+  JDIH BPK regulations, Indonesia (Law 28/2014 Article 42).
+  gov.cn ministry documents (Copyright Law Article 5).
