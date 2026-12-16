@@ -1,0 +1,26 @@
+{
+ "zh-Hans": {
+  "pages": 490,
+  "streams": 8,
+  "starts": 54
+ },
+ "politax": {
+  "pages": 419,
+  "streams": 5,
+  "starts": 184
+ },
+ "tabme": {
+  "pages": 2708,
+  "streams": 121,
+  "starts": 991
+ },
+ "openpss": {
+  "streams": 107,
+  "pages": 10710,
+  "starts": 1542,
+  "by_config": {
+   "LONG": 13,
+   "SHORT": 94
+  }
+ }
+}
