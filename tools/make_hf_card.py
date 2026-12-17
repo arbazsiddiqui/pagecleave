@@ -11,6 +11,7 @@ GH = "https://github.com/arbazsiddiqui/pagecleave/blob/main/"
 META = """---
 license: apache-2.0
 library_name: pagecleave
+pipeline_tag: tabular-classification
 language:
   - en
   - de
@@ -271,6 +272,8 @@ def main():
     body = re.sub(r"^https://github\.com/user-attachments/assets/\S+$",
                   f'<video src="{HF}demo.mp4" poster="{HF}demo-poster.jpg" controls width="100%"></video>', body, flags=re.M)
     body = body.replace('src="assets/results.png"', f'src="{HF}results.png"')
+    # on Hugging Face the demo link goes to the Space; everywhere else it goes to the website
+    body = body.replace("https://arbazsiddiqui.me/pagecleave#demo", "https://huggingface.co/spaces/arbazsiddiqui/pagecleave")
     body = re.sub(r"\]\((?!https?://|#)([^)]+)\)", lambda m: f"]({GH}{m.group(1)})", body)
     body = re.sub(r'src="(?!https?://)([^"]+)"', lambda m: f'src="{GH.replace("/blob/", "/raw/")}{m.group(1)}"', body)
     body = re.sub(r'href="(?!https?://|#)([^"]+)"', lambda m: f'href="{GH}{m.group(1)}"', body)
