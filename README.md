@@ -13,7 +13,7 @@
   <a href="#paperless-ngx"><img alt="Paperless-ngx pre-consume script" src="https://img.shields.io/badge/Paperless--ngx-pre--consume-17541f"></a>
 </p>
 
-https://github.com/user-attachments/assets/e203bff9-f637-4010-aa43-1ab163c8c1ab
+https://github.com/user-attachments/assets/b80e40da-0ee3-4972-9594-751b664a4685
 
 ## Results
 
