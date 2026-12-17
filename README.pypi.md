@@ -83,6 +83,8 @@ pagecleave split scan.pdf --out docs/ --lang deu
 
 Needs [Tesseract](https://tesseract-ocr.github.io/tessdoc/Installation.html) with your language pack. Pages whose PDF text layer has at least 20 characters skip OCR. `--json` prints the documents and each page's start probability.
 
+The model ships inside the package. The first split of each installed version sends one HEAD request for the model's `config.yaml` on Hugging Face, so the install shows up in its download count; nothing about you or your files is sent. `PAGECLEAVE_OFFLINE=1` turns it off.
+
 ```python
 import pagecleave
 

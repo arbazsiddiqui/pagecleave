@@ -7,7 +7,7 @@
 import os
 from dataclasses import dataclass, field
 
-__version__ = "1.0.1"
+__version__ = "1.0.2"
 __all__ = ["Document", "split", "split_texts", "start_probabilities"]
 
 _TREES = None
@@ -28,8 +28,10 @@ class Document:
 def _trees():
     global _TREES
     if _TREES is None:
+        from . import _hub
         from .model import Trees
         _TREES = Trees()
+        _hub.count(__version__)
     return _TREES
 
 
