@@ -1,0 +1,228 @@
+{
+ "piles": 415,
+ "pages": 17243,
+ "gray_mismatch": 0,
+ "paper": {
+  "cases": 60,
+  "changed": 53,
+  "mismatch": 0
+ },
+ "v2": {
+  "joins": 16828,
+  "values": 6209532,
+  "exact": 6209532,
+  "max_feat_diff": 0,
+  "max_prob_diff": 2.220446049250313e-16,
+  "flips": 0,
+  "by_lang": {
+   "hi": {
+    "piles": 7,
+    "joins": 328,
+    "max_prob_diff": 2.7755575615628914e-17,
+    "feat_mismatch": 0
+   },
+   "id": {
+    "piles": 5,
+    "joins": 284,
+    "max_prob_diff": 5.551115123125783e-17,
+    "feat_mismatch": 0
+   },
+   "ja": {
+    "piles": 14,
+    "joins": 400,
+    "max_prob_diff": 1.1102230246251565e-16,
+    "feat_mismatch": 0
+   },
+   "ko": {
+    "piles": 18,
+    "joins": 410,
+    "max_prob_diff": 2.7755575615628914e-17,
+    "feat_mismatch": 0
+   },
+   "th": {
+    "piles": 23,
+    "joins": 390,
+    "max_prob_diff": 2.7755575615628914e-17,
+    "feat_mismatch": 0
+   },
+   "vi": {
+    "piles": 8,
+    "joins": 480,
+    "max_prob_diff": 2.220446049250313e-16,
+    "feat_mismatch": 0
+   },
+   "zh-Hans": {
+    "piles": 8,
+    "joins": 499,
+    "max_prob_diff": 1.1102230246251565e-16,
+    "feat_mismatch": 0
+   },
+   "zh-Hant": {
+    "piles": 7,
+    "joins": 431,
+    "max_prob_diff": 2.220446049250313e-16,
+    "feat_mismatch": 0
+   },
+   "nl": {
+    "piles": 88,
+    "joins": 6840,
+    "max_prob_diff": 2.220446049250313e-16,
+    "feat_mismatch": 0
+   },
+   "en": {
+    "piles": 152,
+    "joins": 3900,
+    "max_prob_diff": 2.220446049250313e-16,
+    "feat_mismatch": 0
+   },
+   "de": {
+    "piles": 15,
+    "joins": 508,
+    "max_prob_diff": 2.7755575615628914e-17,
+    "feat_mismatch": 0
+   },
+   "es": {
+    "piles": 13,
+    "joins": 576,
+    "max_prob_diff": 2.7755575615628914e-17,
+    "feat_mismatch": 0
+   },
+   "fr": {
+    "piles": 14,
+    "joins": 421,
+    "max_prob_diff": 1.3877787807814457e-17,
+    "feat_mismatch": 0
+   },
+   "it": {
+    "piles": 14,
+    "joins": 386,
+    "max_prob_diff": 5.551115123125783e-17,
+    "feat_mismatch": 0
+   },
+   "pl": {
+    "piles": 15,
+    "joins": 540,
+    "max_prob_diff": 1.1102230246251565e-16,
+    "feat_mismatch": 0
+   },
+   "pt": {
+    "piles": 14,
+    "joins": 435,
+    "max_prob_diff": 2.220446049250313e-16,
+    "feat_mismatch": 0
+   }
+  }
+ },
+ "fix2": {
+  "joins": 16828,
+  "values": 6748028,
+  "exact": 6748028,
+  "max_feat_diff": 0,
+  "max_prob_diff": 2.220446049250313e-16,
+  "flips": 0,
+  "by_lang": {
+   "hi": {
+    "piles": 7,
+    "joins": 328,
+    "max_prob_diff": 6.938893903907228e-18,
+    "feat_mismatch": 0
+   },
+   "id": {
+    "piles": 5,
+    "joins": 284,
+    "max_prob_diff": 6.938893903907228e-18,
+    "feat_mismatch": 0
+   },
+   "ja": {
+    "piles": 14,
+    "joins": 400,
+    "max_prob_diff": 2.220446049250313e-16,
+    "feat_mismatch": 0
+   },
+   "ko": {
+    "piles": 18,
+    "joins": 410,
+    "max_prob_diff": 2.220446049250313e-16,
+    "feat_mismatch": 0
+   },
+   "th": {
+    "piles": 23,
+    "joins": 390,
+    "max_prob_diff": 2.7755575615628914e-17,
+    "feat_mismatch": 0
+   },
+   "vi": {
+    "piles": 8,
+    "joins": 480,
+    "max_prob_diff": 1.1102230246251565e-16,
+    "feat_mismatch": 0
+   },
+   "zh-Hans": {
+    "piles": 8,
+    "joins": 499,
+    "max_prob_diff": 2.220446049250313e-16,
+    "feat_mismatch": 0
+   },
+   "zh-Hant": {
+    "piles": 7,
+    "joins": 431,
+    "max_prob_diff": 1.3877787807814457e-17,
+    "feat_mismatch": 0
+   },
+   "nl": {
+    "piles": 88,
+    "joins": 6840,
+    "max_prob_diff": 2.220446049250313e-16,
+    "feat_mismatch": 0
+   },
+   "en": {
+    "piles": 152,
+    "joins": 3900,
+    "max_prob_diff": 2.220446049250313e-16,
+    "feat_mismatch": 0
+   },
+   "de": {
+    "piles": 15,
+    "joins": 508,
+    "max_prob_diff": 2.7755575615628914e-17,
+    "feat_mismatch": 0
+   },
+   "es": {
+    "piles": 13,
+    "joins": 576,
+    "max_prob_diff": 5.551115123125783e-17,
+    "feat_mismatch": 0
+   },
+   "fr": {
+    "piles": 14,
+    "joins": 421,
+    "max_prob_diff": 2.7755575615628914e-17,
+    "feat_mismatch": 0
+   },
+   "it": {
+    "piles": 14,
+    "joins": 386,
+    "max_prob_diff": 3.469446951953614e-18,
+    "feat_mismatch": 0
+   },
+   "pl": {
+    "piles": 15,
+    "joins": 540,
+    "max_prob_diff": 5.551115123125783e-17,
+    "feat_mismatch": 0
+   },
+   "pt": {
+    "piles": 14,
+    "joins": 435,
+    "max_prob_diff": 1.1102230246251565e-16,
+    "feat_mismatch": 0
+   }
+  }
+ },
+ "ms": {
+  "decode": 171642.62173999997,
+  "features": 67760.76380699986,
+  "fix2": 3249.464658000206,
+  "trees": 449.29908599978876
+ }
+}

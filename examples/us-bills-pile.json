@@ -1,0 +1,21 @@
+{
+ "pdf": "us-bills-pile.pdf",
+ "pages": 48,
+ "starts": [
+  1,
+  4,
+  9,
+  27,
+  31,
+  45
+ ],
+ "documents": [
+  "govinfo/BILLS-118hr1155ih",
+  "govinfo/BILLS-118hr538ih",
+  "govinfo/BILLS-118hr1294ih",
+  "govinfo/BILLS-118hr1360ih",
+  "govinfo/BILLS-118hr5027ih",
+  "govinfo/BILLS-118hr5438ih"
+ ],
+ "source": "release_data dev selection pile fedpile_train_0009 (US House bills from govinfo.gov, public domain)"
+}
