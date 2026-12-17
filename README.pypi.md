@@ -7,7 +7,7 @@
 <p>
   <a href="https://huggingface.co/arbazsiddiqui/pagecleave"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20model-pagecleave-yellow"></a>
   <a href="https://github.com/arbazsiddiqui/pagecleave"><img alt="GitHub" src="https://img.shields.io/badge/github-pagecleave-181717?logo=github"></a>
-  <a href="https://pypi.org/project/pagecleave/"><img alt="PyPI" src="https://img.shields.io/pypi/v/pagecleave?label=pypi&cacheSeconds=3600"></a>
+  <a href="https://pypi.org/project/pagecleave/"><img alt="PyPI" src="https://img.shields.io/pypi/v/pagecleave?label=pypi"></a>
   <a href="#results"><img alt="F1 0.929 in 15 languages" src="https://img.shields.io/badge/F1%200.929-in%2015%20languages-brightgreen"></a>
   <a href="https://github.com/arbazsiddiqui/pagecleave/blob/main/LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-blue"></a>
   <a href="#paperless-ngx"><img alt="Paperless-ngx pre-consume script" src="https://img.shields.io/badge/Paperless--ngx-pre--consume-17541f"></a>
