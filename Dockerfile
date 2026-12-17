@@ -1,4 +1,4 @@
-# PageCleave command line with Tesseract and the 16 language packs it was trained with.
+# PageCleave command line with Tesseract and the language packs for its 15 languages (Chinese in both scripts).
 #   docker build -t pagecleave .
 #   docker run --rm -v "$PWD:/data" pagecleave split /data/scan.pdf --out /data/docs --lang deu
 FROM python:3.12-slim-bookworm

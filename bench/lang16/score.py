@@ -1,6 +1,6 @@
-"""Score the PageCleave 16-language result.
+"""Score the PageCleave 15-language result.
 
-The 16 languages are 13 configs of the PageCleave-Bench dataset (arbazsiddiqui/pagecleave-bench on Hugging Face) plus
+The 16 test sets (15 languages, with Chinese scored separately in simplified and traditional script) are 13 configs of the PageCleave-Bench dataset (arbazsiddiqui/pagecleave-bench on Hugging Face) plus
 three sets that cannot be hosted there: Simplified Chinese (gov.cn), Dutch (OpenPSS SHORT and LONG test) and English
 (TABME++ test folders plus the PoliTax-Split test returns with no added noise). Their labels are in links/*.jsonl and
 the OpenPSS mirror; rebuild.py fetches their pages.
@@ -9,8 +9,8 @@ The rule is the one used by the Nutrient doc-split leaderboard:
 - A prediction is one 0 or 1 per page, 1 meaning "this page starts a new document".
 - The first page of every stream always starts a document, so it is left out of every count.
 - True and false positives and negatives are added up over every other page of every stream in a language.
-- Boundary F1 and Cohen's kappa come from that one pooled table. The 16-language score is the plain mean over the
-  16 languages.
+- Boundary F1 and Cohen's kappa come from that one pooled table. The 15-language score is the plain mean over the
+  16 test sets.
 
 Usage:
   python score.py --lang16 --pred predictions/pagecleave-fix2.lang16.json
@@ -173,7 +173,7 @@ def lang16(preds, repo=REPO, rebuilt=None, allow_incomplete=False):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pred", required=True)
-    ap.add_argument("--lang16", action="store_true", help="score all 16 languages (the only mode; kept for clarity)")
+    ap.add_argument("--lang16", action="store_true", help="score all 16 test sets (the only mode; kept for clarity)")
     ap.add_argument("--rebuilt", help="folder with rebuild.py output: zh-Hans, openpss, tabme and politax .parquet")
     ap.add_argument("--repo", default=REPO, help="dataset id, or a local copy of it")
     ap.add_argument("--allow-incomplete", action="store_true", help="score a rebuild that is missing pages")
@@ -182,7 +182,7 @@ def main():
     for c, r in rows.items():
         print(f"{c:8s} F1 {r['f1']:.4f}  kappa {r['kappa']:.4f}  perfect {r['perfect_streams']:.3f}  "
               f"streams {r['streams']}  internal pages {r['internal_pages']}")
-    print(f"16-language mean: F1 {macro['f1']:.4f}  kappa {macro['kappa']:.4f}  perfect {macro['perfect_streams']:.3f}")
+    print(f"15-language mean (16 test sets): F1 {macro['f1']:.4f}  kappa {macro['kappa']:.4f}  perfect {macro['perfect_streams']:.3f}")
 
 
 if __name__ == "__main__":

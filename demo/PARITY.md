@@ -9,7 +9,7 @@ the pickle sha256 020e5282...). Run on 2026-12-16.
 
 | | Count | Matches |
 |---|---:|---|
-| Piles | 415 | all 16 languages, dev selection role only |
+| Piles | 415 | all 15 languages (Chinese in both scripts), dev selection role only |
 | Pages | 17,243 | 224 x 224 squares bit-identical on every page (sha256) |
 | Joins | 16,828 | |
 | Feature values, 401 columns | 6,748,028 | all bit-identical (max difference 0) |

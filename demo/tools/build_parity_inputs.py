@@ -1,4 +1,4 @@
-"""Parity inputs: every dev selection pile in the 16 languages (never a sealed test file), with the page text and
+"""Parity inputs: every dev selection pile in the 15 languages (Chinese in both scripts) (never a sealed test file), with the page text and
 the page image the training code reads (the 224 benchmark PNG, or the full-resolution degraded raster for Asian
 pages as in training), plus blank-text copies of two piles per language (the model's no-OCR path).
 Usage: python3 build_parity_inputs.py RASTER_DIR OUT.pkl

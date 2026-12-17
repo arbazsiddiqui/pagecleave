@@ -1,6 +1,6 @@
 # PageCleave
 
-**Splits a scanned stack of pages into separate documents.** One PDF in, one PDF per letter, form or contract out. More accurate than every open model we tested, in 16 languages. The model is 1.3 MB, about 700x smaller than the next best, and runs on a CPU. Plugs into [Paperless-ngx](#paperless-ngx).
+**Splits a scanned stack of pages into separate documents.** One PDF in, one PDF per letter, form or contract out. More accurate than every open model we tested, in 15 languages. The model is 1.3 MB, about 700x smaller than the next best, and runs on a CPU. Plugs into [Paperless-ngx](#paperless-ngx).
 
 **[Model on Hugging Face](https://huggingface.co/arbazsiddiqui/pagecleave)** · **[Try it in your browser](https://arbazsiddiqui.me/pagecleave#demo)** · **[Dataset](https://huggingface.co/datasets/arbazsiddiqui/pagecleave-bench)** · **[Write-up](https://arbazsiddiqui.me/pagecleave)**
 
@@ -8,7 +8,7 @@
   <a href="https://huggingface.co/arbazsiddiqui/pagecleave"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20model-pagecleave-yellow"></a>
   <a href="https://github.com/arbazsiddiqui/pagecleave"><img alt="GitHub" src="https://img.shields.io/badge/github-pagecleave-181717?logo=github"></a>
   <a href="https://pypi.org/project/pagecleave/"><img alt="PyPI" src="https://img.shields.io/pypi/v/pagecleave?label=pypi&cacheSeconds=3600"></a>
-  <a href="#results"><img alt="16-language F1 0.929" src="https://img.shields.io/badge/16--language%20F1-0.929-brightgreen"></a>
+  <a href="#results"><img alt="F1 0.929 in 15 languages" src="https://img.shields.io/badge/F1%200.929-in%2015%20languages-brightgreen"></a>
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-blue"></a>
   <a href="#paperless-ngx"><img alt="Paperless-ngx pre-consume script" src="https://img.shields.io/badge/Paperless--ngx-pre--consume-17541f"></a>
 </p>
@@ -17,7 +17,7 @@ https://github.com/user-attachments/assets/e203bff9-f637-4010-aa43-1ab163c8c1ab
 
 ## Results
 
-<img src="assets/results.png" alt="PageCleave scores 0.929 split accuracy over 16 languages and 0.947 on English, against 0.599 and 0.759 for Nutrient doc-split-v1 (934 MB), SigLIP2 and bert-pss, at 1.3 MB" width="100%">
+<img src="assets/results.png" alt="PageCleave scores 0.929 split accuracy over 15 languages and 0.947 on English, against 0.599 and 0.759 for Nutrient doc-split-v1 (934 MB), SigLIP2 and bert-pss, at 1.3 MB" width="100%">
 
 Scores are F1 on document starts: 1.0 finds every start with no false ones.
 
@@ -72,7 +72,7 @@ Other rows from [Nutrient's leaderboard](https://huggingface.co/spaces/nutrientd
 | Indonesian | **0.913** | 0.571 | 0.000 | 0.273 |
 | **Average** | **0.929** | 0.599 | 0.230 | 0.157 |
 
-699 held-out stacks, 26,915 pages: EU acts, Asian government gazettes, OpenPSS and TABME++. Ahead in every language (95% intervals above zero); some languages have under 25 stacks. The 13 hosted languages are on [PageCleave-Bench](https://huggingface.co/datasets/arbazsiddiqui/pagecleave-bench); the Dutch, Simplified Chinese and English cells are rebuilt and scored with [bench/lang16](bench/lang16). SigLIP2 read 224 px pages; full-size pages did not help it overall. bert-pss reads English text only. Gemini on a 45-stack sample: 0.950, PageCleave 0.882 on the same stacks.
+The average is over 15 languages, with Chinese scored separately in simplified and traditional script. 699 held-out stacks, 26,915 pages: EU acts, Asian government gazettes, OpenPSS and TABME++. Ahead in every language (95% intervals above zero); some languages have under 25 stacks. The 13 hosted languages are on [PageCleave-Bench](https://huggingface.co/datasets/arbazsiddiqui/pagecleave-bench); the Dutch, Simplified Chinese and English cells are rebuilt and scored with [bench/lang16](bench/lang16). SigLIP2 read 224 px pages; full-size pages did not help it overall. bert-pss reads English text only. Gemini on a 45-stack sample: 0.950, PageCleave 0.882 on the same stacks.
 
 ## Use
 
@@ -151,7 +151,7 @@ The 401 numbers come in six groups:
 | Forms | form numbers, schedules and revision years that change from one page to the next |
 | The stack | how this pair compares with every other pair in the same stack, so a stack of unrelated one-page letters reads differently from one long report |
 
-Most clues are numbers, positions and character overlaps rather than words, which is why one small model works across 16 languages and six writing systems. Trees need no GPU and no deep learning runtime: the model is a JSON file that Python and the browser read the same way, at about 10 ms a page.
+Most clues are numbers, positions and character overlaps rather than words, which is why one small model works across 15 languages and six writing systems. Trees need no GPU and no deep learning runtime: the model is a JSON file that Python and the browser read the same way, at about 10 ms a page.
 
 ## Training
 

@@ -1,4 +1,4 @@
-"""Rebuild the three sets of the 16-language result that PageCleave-Bench does not host (zh-Hans, Dutch, English).
+"""Rebuild the three sets of the 15-language result that PageCleave-Bench does not host (zh-Hans, Dutch, English).
 
   python rebuild.py zh-Hans  --links links/zh-Hans.jsonl  --out zh-Hans.parquet   # gov.cn PDFs, Tesseract chi_sim+eng
   python rebuild.py politax  --links links/politax.jsonl  --out politax.parquet   # PoliTax-Split PDFs, Tesseract eng

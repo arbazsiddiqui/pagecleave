@@ -1,12 +1,12 @@
-# 16-language result
+# 15-language result
 
-PageCleave's 16-language score (0.929 F1) uses 13 language configs of [PageCleave-Bench](https://huggingface.co/datasets/arbazsiddiqui/pagecleave-bench) plus three sets that dataset cannot host:
+PageCleave's 15-language score (0.929 F1) is the mean over 16 test sets, with Chinese scored separately in simplified and traditional script. It uses 13 language configs of [PageCleave-Bench](https://huggingface.co/datasets/arbazsiddiqui/pagecleave-bench) plus three sets that dataset cannot host:
 
 - Simplified Chinese: gov.cn ministry documents (8 stacks, 490 pages), fetched and rebuilt by `rebuild.py`.
 - Dutch: OpenPSS SHORT and LONG test (107 stacks), from [nutrientdocs/openpss-mirror](https://huggingface.co/datasets/nutrientdocs/openpss-mirror).
 - English: TABME++ test folders ([bevaya/TABMEpp](https://huggingface.co/datasets/bevaya/TABMEpp)) plus the PoliTax-Split test returns with no added noise ([Extend-AI/PoliTax-Split](https://huggingface.co/datasets/Extend-AI/PoliTax-Split)).
 
-`links/*.jsonl` lists every page of those sets with its source and label. `predictions/` has PageCleave's predictions on all 16 languages.
+`links/*.jsonl` lists every page of those sets with its source and label. `predictions/` has PageCleave's predictions on all 16 test sets.
 
 ## Score
 

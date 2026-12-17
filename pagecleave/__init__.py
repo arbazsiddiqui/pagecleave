@@ -7,7 +7,7 @@
 import os
 from dataclasses import dataclass, field
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __all__ = ["Document", "split", "split_texts", "start_probabilities"]
 
 _TREES = None
