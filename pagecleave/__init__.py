@@ -7,7 +7,7 @@
 import os
 from dataclasses import dataclass, field
 
-__version__ = "1.0.2"
+__version__ = "1.0.3"
 __all__ = ["Document", "split", "split_texts", "start_probabilities"]
 
 _TREES = None
@@ -41,6 +41,7 @@ def start_probabilities(texts, images=None):
     import warnings
     import numpy as np
     from ._image import prepare
+    from ._stamps import strip_bates
     from .features import pile_features
     if images is not None and len(images) != len(texts):
         raise ValueError(f"{len(texts)} texts but {len(images)} images")
@@ -48,7 +49,7 @@ def start_probabilities(texts, images=None):
         warnings.warn("pagecleave: no page images given. The model was trained with them; text only finds far "
                       "fewer starts (dev F1 0.69 against 0.95). Pass images= for the full model.", stacklevel=3)
     grays = None if images is None else [prepare(im) for im in images]
-    p = _trees().predict_proba(pile_features(list(texts), grays))
+    p = _trees().predict_proba(pile_features(strip_bates(list(texts)), grays))
     return [1.0] * min(1, len(texts)) + [float(x) for x in np.asarray(p)]
 
 
